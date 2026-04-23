@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: lostfound-frontend
+    runtime: node
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    startCommand: npx serve -s build -l 3000
+    envVars:
+      - key: REACT_APP_API_URL
+        sync: false
